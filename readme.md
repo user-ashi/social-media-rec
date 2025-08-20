@@ -16,8 +16,8 @@ This project is a **Social Media Content Recommender** that provides personalize
 
 1. **Clone the Repository**:
    ```bash
-   git clone https://github.com/karan3691/social-media-recommender.git
-   cd social-media-recommender
+   git clone https://github.com/user-ashi/social-media-rec.git
+   cd social-media-rec
    ```
 
 2. **Install Dependencies**:
